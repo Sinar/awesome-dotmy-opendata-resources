@@ -32,6 +32,8 @@
 * [DataPortal.asia - Malaysia](https://dataportal.asia/dataset?vocab_economy_names=Malaysia) - Aggregated catalogue of ~14,000 Malaysian datasets from data.gov.my and other Asian sources by [AODP](https://dataportal.asia/about/dpa).
 * [Politikus](https://politikus.sinarproject.org/open-data) - Structured open data on political integrity, PEPs, government procurement, and elections following Popolo and BODS standards by [Sinar Project (GH)](https://github.com/Sinar/).
 
+* [Malaysia Public Holidays 2027 by State](https://github.com/malaysiacalender/malaysia-public-holidays-2027) - CSV and iCalendar (ICS) files of 2027 federal and state public holidays for all 16 states and federal territories by [Malaysia Calendar](https://malaysiacalender.com/).
+
 ### Research & Science Data
 * [Malaysia Open Science Platform Research Data](https://mosp.gov.my/research-field) - covering various Research Fields in the Sciences(Medical/Health Sciences, Climate, Energy, Engineering, Material Sciences, IT, Agriculture, Food Sciences & etc)  as well as Arts (Lang, Education, Arts, Social Science, Business, Finance & Economics) by [Akademi SAINS Malaysia](https://www.akademisains.gov.my/).
 
